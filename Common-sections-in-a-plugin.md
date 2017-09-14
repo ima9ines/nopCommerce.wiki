@@ -20,14 +20,22 @@
 ![update plugin drop-down menu](https://i.pinimg.com/originals/75/41/48/754148bd6059a7d1cc1b2ea6092b545e.png)
 
 * Update Plugin - Settings
+
+  You can click on this action to update settings for the current plugin.
 * Update Plugin - Resources
+
+  You can click on this action to update resources (languages) for the current plugin.
 ***
 > ### Plugin settings drop-down menu
 
 ![plugin settings drop-down menu](https://i.pinimg.com/originals/bd/a2/9f/bda29f368ac5e59577c79cbb10c9138b.png)
 
 * Plugin Settings - Common Settings
+
+  You can click on this action to go to common settings for entire plugins.
 * Plugin Settings - Widget Zones
+
+  You can click on this action to manage entire widget zones in the system.
 ***
 > ### Installed plugins drop-down menu
 
@@ -41,7 +49,17 @@ Show all installed plugins from us. You can click on an installed plugin from dr
 
 * Buy us a beer
 * Please rate
+  
+  You can click on this link to vote and write a review for our plugins.
 * Suggest features
+
+  You can click on this link to suggest a feature or more for our plugins. Feel free to do it, you are alway welcome :).
 * Help document
+
+  You can click on this link to view the help document for the current plugin.
 * Report bugs
+
+  You can click on this link to report bugs of our plugins.
 * Follow us
+
+  We are on nopCommerce, and social networks to sharing and building a better nopCommerce eco system.
