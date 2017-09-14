@@ -22,11 +22,11 @@
     In additional, you can also select a size for the shopping-cart remove button. By default, the options are 32x32, 48x48 and 64x64
 * In the **public store**
 
-  * The layout with **default settings**
+  * The layout with **default settings** (bigger photo [link](https://i.pinimg.com/originals/74/68/5b/74685b402683dd04123fbdc847d04781.png))
 
     ![default settings](https://i.pinimg.com/originals/74/68/5b/74685b402683dd04123fbdc847d04781.png)
 
-  * The layout with **custom settings**
+  * The layout with **custom settings** (bigger photo [link](https://i.pinimg.com/originals/d3/22/1e/d3221ea0deb3ad889e0bd6466ead3ae0.png))
 
     ![custom settings](https://i.pinimg.com/originals/d3/22/1e/d3221ea0deb3ad889e0bd6466ead3ae0.png)
 ***
