@@ -35,7 +35,9 @@
   You can click on this action to go to common settings for entire plugins.
 * Plugin Settings - Widget Zones
 
-  You can click on this action to manage entire widget zones in the system.
+  You can click on this action to manage (add new, edit or delete) entire widget zones in the system.
+
+  ![Widget Zones](https://i.pinimg.com/originals/00/61/87/006187323a9a746430a51cefc3baf4f1.png)
 ***
 > ### Installed plugins drop-down menu
 
