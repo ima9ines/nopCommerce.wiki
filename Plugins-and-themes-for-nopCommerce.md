@@ -36,3 +36,5 @@
 * Commercial plugins
 ***
 > Themes
+* FREE themes
+* Commercial themes
