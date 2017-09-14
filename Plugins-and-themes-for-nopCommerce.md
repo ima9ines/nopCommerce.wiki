@@ -1,7 +1,7 @@
 > ### Plugins
 * FREE plugins
 1. CORE
-2. Bao Kim
+2. Bao Kim - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Bao-Kim-plugin)
 3. Best Selling Products
 4. Categories Sitemap
 5. Disqus
@@ -27,12 +27,12 @@
 25. Product Reviews
 26. Product Sale Off Label
 27. Product Vendor Details
-28. Shopping-cart Remove Button
+28. Shopping-cart Remove Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Shoppingcart-Remove-Button-plugin)
 29. Top Highest Price Products
 30. Top Lowest Price Products
 31. Top Rated Products
-32. Wishlist Add to Cart Button
-33. Wishlist Remove Button
+32. Wishlist Add to Cart Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Wishlist-Add-to-Cart-Button-plugin)
+33. Wishlist Remove Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Wishlist-Remove-Button-plugin)
 * Commercial plugins
 ***
 > ### Themes
