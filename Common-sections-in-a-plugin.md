@@ -48,6 +48,8 @@ Show all installed plugins from us. You can click on an installed plugin from dr
 ![about this plugin list box](https://i.pinimg.com/originals/37/e6/ec/37e6ec7d5432ca9d69e02890bcbe29de.png)
 
 * Buy us a beer
+
+  Please support us to build more FREE plugins and themes for nopCommerce community.
 * Please rate
   
   You can click on this link to vote and write a review for our plugins.
