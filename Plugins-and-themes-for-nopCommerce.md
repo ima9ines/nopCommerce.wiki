@@ -1,4 +1,4 @@
-> Plugins
+> ### Plugins
 * FREE plugins
 1. CORE
 2. Bao Kim
@@ -35,6 +35,6 @@
 33. Wishlist Remove Button
 * Commercial plugins
 ***
-> Themes
+> ### Themes
 * FREE themes
 * Commercial themes
