@@ -8,7 +8,7 @@
   ![Shoppingcart Remove Button plugin configuration page](https://i.pinimg.com/originals/f7/7f/88/f77f88a2381260a60269cbd9417d32de.png)
 ***
 > ### How to use
-* The **Plugin Settings*** page
+* In the **Plugin Settings** page
 
   * The **Remove Button Icon** setting
 
@@ -20,5 +20,14 @@
     ![Icon Size setting](https://i.pinimg.com/originals/71/5e/0b/715e0b9dc87ae2762eb6ee7e401993e9.png)
  
     In additional, you can also select a size for the shopping-cart remove button. By default, the options are 32x32, 48x48 and 64x64
+* In the **public store**
+
+  * The layout with **default settings**
+
+    ![default settings](https://i.pinimg.com/originals/74/68/5b/74685b402683dd04123fbdc847d04781.png)
+
+  * The layout with **custom settings**
+
+    ![custom settings](https://i.pinimg.com/originals/d3/22/1e/d3221ea0deb3ad889e0bd6466ead3ae0.png)
 ***
 > ### Video
