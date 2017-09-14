@@ -64,4 +64,4 @@ Show all installed plugins from us. You can click on an installed plugin from dr
   You can click on this link to report bugs of our plugins.
 * Follow us
 
-  We are on nopCommerce, and social networks to sharing and building a better nopCommerce eco system.
+  We are on nopCommerce, and social networks to sharing and building a better nopCommerce eco system. Please follow us and share your ideas.
