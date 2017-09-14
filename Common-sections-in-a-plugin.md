@@ -1,4 +1,4 @@
-> ### ima9ines drop-down menu
+> ### The "ima9ines" drop-down menu
 
 ![ima9ines's drop-down menu](https://i.pinimg.com/originals/ef/be/27/efbe27768f19e17c72ea14c184e8a69c.png)
 
@@ -15,7 +15,7 @@
 
   You can click on this link to view all commercial themes provided from us.
 ***
-> ### Update plugin drop-down menu
+> ### The "Update Plugin" drop-down menu
 
 ![update plugin drop-down menu](https://i.pinimg.com/originals/75/41/48/754148bd6059a7d1cc1b2ea6092b545e.png)
 
@@ -26,7 +26,7 @@
 
   You can click on this action to update resources (languages) for the current plugin.
 ***
-> ### Plugin settings drop-down menu
+> ### The "Plugin Settings" drop-down menu
 
 ![plugin settings drop-down menu](https://i.pinimg.com/originals/bd/a2/9f/bda29f368ac5e59577c79cbb10c9138b.png)
 
@@ -39,13 +39,13 @@
 
   ![Widget Zones](https://i.pinimg.com/originals/00/61/87/006187323a9a746430a51cefc3baf4f1.png)
 ***
-> ### Installed plugins drop-down menu
+> ### The "Installed Plugins" drop-down menu
 
 ![installed plugins drop-down menu](https://i.pinimg.com/originals/f7/de/c3/f7dec30b4072d68f7623ccd1c5fa7e55.png)
 
 Show all installed plugins from us. You can click on an installed plugin from drop-down menu to navigate to that plugin's settings page.
 ***
-> ### About this plugin list box
+> ### The "About this Plugin" list box
 
 ![about this plugin list box](https://i.pinimg.com/originals/37/e6/ec/37e6ec7d5432ca9d69e02890bcbe29de.png)
 
