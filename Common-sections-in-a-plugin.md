@@ -49,7 +49,7 @@ Show all installed plugins from us. You can click on an installed plugin from dr
 
 * Buy us a beer
 
-  Please support us to build more FREE plugins and themes for nopCommerce community.
+  Please support us to build more FREE plugins and FREE themes for nopCommerce community.
 * Please rate
   
   You can click on this link to vote and write a review for our plugins.
