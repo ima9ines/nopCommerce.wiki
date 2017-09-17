@@ -33,8 +33,5 @@
 31. Top Rated Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Top-Rated-Products-plugin)
 32. Wishlist Add to Cart Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Wishlist-Add-to-Cart-Button-plugin)
 33. Wishlist Remove Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Wishlist-Remove-Button-plugin)
-* Commercial plugins
 ***
-> ### Themes
-* FREE themes
-* Commercial themes
+* Commercial plugins
