@@ -1,6 +1,6 @@
 > ### Plugins
 * FREE plugins
-1. CORE - [how to use](https://github.com/ima9ines/nopCommerce/wiki/CORE-plugin)
+1. **CORE** - [how to use](https://github.com/ima9ines/nopCommerce/wiki/CORE-plugin)
 2. Bao Kim - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Bao-Kim-plugin)
 3. Best Selling Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Best-Selling-Products-plugin)
 4. Categories Sitemap - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Categories-Sitemap-plugin)
