@@ -18,7 +18,7 @@
 16. Manufacturers with Products
 17. Most Viewed Blog Posts
 18. Most Viewed News
-19. Most Viewed Products
+19. Most Viewed Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Most-Viewed-Products-plugin)
 20. Most Viewed Topics
 21. New Products
 22. Ngan Luong
