@@ -2,35 +2,35 @@
 * FREE plugins
 1. CORE - [how to use](https://github.com/ima9ines/nopCommerce/wiki/CORE-plugin)
 2. Bao Kim - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Bao-Kim-plugin)
-3. Best Selling Products
-4. Categories Sitemap
-5. Disqus
-6. Facebook Comments
-7. Facebook Embedded Comments
-8. Facebook Embedded Posts
-9. Facebook Embedded Videos
-10. Facebook Like Box
-11. Facebook Like Button
-12. Featured Categories
-13. Featured Categories with Products
-14. Featured Products
-15. Manufacturers
-16. Manufacturers with Products
-17. Most Viewed Blog Posts
-18. Most Viewed News
+3. Best Selling Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Best-Selling-Products-plugin)
+4. Categories Sitemap - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Categories-Sitemap-plugin)
+5. Disqus - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Disqus-plugin)
+6. Facebook Comments - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Comments-plugin)
+7. Facebook Embedded Comments - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Embedded-Comments-plugin)
+8. Facebook Embedded Posts - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Embedded-Posts-plugin)
+9. Facebook Embedded Videos - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Embedded-Videos-plugin)
+10. Facebook Like Box - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Like-Box-plugin)
+11. Facebook Like Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Like-Button-plugin)
+12. Featured Categories - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Featured-Categories-plugin)
+13. Featured Categories with Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Featured-Categories-with-Products-plugin)
+14. Featured Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Featured-Products-plugin)
+15. Manufacturers - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Manufacturers-plugin)
+16. Manufacturers with Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Manufacturers-with-Products-plugin)
+17. Most Viewed Blog Posts - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Most-Viewed-Blog-Posts-plugin)
+18. Most Viewed News - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Most-Viewed-News-plugin)
 19. Most Viewed Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Most-Viewed-Products-plugin)
-20. Most Viewed Topics
-21. New Products
-22. Ngan Luong
-23. Product Affiliate Link
-24. Product Badges
-25. Product Reviews
-26. Product Sale Off Label
-27. Product Vendor Details
+20. Most Viewed Topics - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Most-Viewed-Topics-plugin)
+21. New Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-New-Products-plugin)
+22. Ngan Luong - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Ngan-Luong-plugin)
+23. Product Affiliate Link - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Product-Affiliate-Link-plugin)
+24. Product Badges - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Product-Badges-plugin)
+25. Product Reviews - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Product-Reviews-plugin)
+26. Product Sale Off Label - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Product-Sale-Off-Label-plugin)
+27. Product Vendor Details - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Product-Vendor-Details-plugin)
 28. Shopping-cart Remove Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Shoppingcart-Remove-Button-plugin)
-29. Top Highest Price Products
-30. Top Lowest Price Products
-31. Top Rated Products
+29. Top Highest Price Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Top-Highest-Price-Products-plugin)
+30. Top Lowest Price Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Top-Lowest-Price-Products-plugin)
+31. Top Rated Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Top-Rated-Products-plugin)
 32. Wishlist Add to Cart Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Wishlist-Add-to-Cart-Button-plugin)
 33. Wishlist Remove Button - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Wishlist-Remove-Button-plugin)
 * Commercial plugins
