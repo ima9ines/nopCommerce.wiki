@@ -1,3 +1,14 @@
+> ### The widget zone settings
+
+![The widget zone settings](https://i.pinimg.com/originals/f4/5a/fe/f45afee8f2c6448136f7350ba8c67672.png)
+
+* The "Default Widget Zone" setting
+
+  This field is readonly. It is the default widget zone for plugin renders its UI to.
+* The "Widget Zones" setting
+
+  You can replace default widget zone by enter a new widget zone inside this field. In additional, you can add multiple widget zones here. It means your plugin will rendered at multiple places.
+***
 > ### The "ima9ines" drop-down menu
 
 ![ima9ines's drop-down menu](https://i.pinimg.com/originals/ef/be/27/efbe27768f19e17c72ea14c184e8a69c.png)
