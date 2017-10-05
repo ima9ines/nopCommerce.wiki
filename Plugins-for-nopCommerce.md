@@ -6,6 +6,7 @@
   * Best Selling Products - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Best-Selling-Products-plugin)
   * Categories Sitemap - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Categories-Sitemap-plugin)
   * Disqus - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Disqus-plugin)
+  * Extended Features - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Extended-Features-plugin)
   * Facebook Comments - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Comments-plugin)
   * Facebook Embedded Comments - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Embedded-Comments-plugin)
   * Facebook Embedded Posts - [how to use](https://github.com/ima9ines/nopCommerce/wiki/How-to-use-Facebook-Embedded-Posts-plugin)
